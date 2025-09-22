@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "crypto dll c++", "crypto dll c++\crypto dll c++.vcxproj", "{FCFFF85E-6AAB-4F71-B846-F201DD78EFE2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FCFFF85E-6AAB-4F71-B846-F201DD78EFE2}.Debug|x64.ActiveCfg = Debug|x64
+		{FCFFF85E-6AAB-4F71-B846-F201DD78EFE2}.Debug|x64.Build.0 = Debug|x64
+		{FCFFF85E-6AAB-4F71-B846-F201DD78EFE2}.Debug|x86.ActiveCfg = Debug|Win32
+		{FCFFF85E-6AAB-4F71-B846-F201DD78EFE2}.Debug|x86.Build.0 = Debug|Win32
+		{FCFFF85E-6AAB-4F71-B846-F201DD78EFE2}.Release|x64.ActiveCfg = Release|x64
+		{FCFFF85E-6AAB-4F71-B846-F201DD78EFE2}.Release|x64.Build.0 = Release|x64
+		{FCFFF85E-6AAB-4F71-B846-F201DD78EFE2}.Release|x86.ActiveCfg = Release|Win32
+		{FCFFF85E-6AAB-4F71-B846-F201DD78EFE2}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6882EE10-210F-4300-B95C-AA2D01B207D2}
+	EndGlobalSection
+EndGlobal
